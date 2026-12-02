@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="490" viewBox="0 0 1200 490" role="img" aria-labelledby="title desc">
+  <title id="title">Legado 在线书源工作流示意</title>
+  <desc id="desc">依次导入书源、启用所需来源、搜索在线书籍并按需加载章节。</desc>
+  <defs>
+    <linearGradient id="canvas" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101a28"/><stop offset="1" stop-color="#1a2b3a"/></linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a1edd1"/><stop offset="1" stop-color="#76c7e5"/></linearGradient>
+  </defs>
+  <rect width="1200" height="490" rx="26" fill="url(#canvas)"/>
+  <text x="54" y="61" fill="#d9e7ef" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="20" font-weight="700">Legado 在线书源</text>
+  <text x="54" y="88" fill="#91a5b9" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="12">导入熟悉的书源，用搜索结果建立自己的在线书架</text>
+  <g font-family="Arial,'Noto Sans CJK SC',sans-serif">
+    <rect x="46" y="124" width="336" height="286" rx="15" fill="#192635" stroke="#344a5d"/>
+    <circle cx="77" cy="158" r="16" fill="url(#mint)"/><text x="77" y="163" fill="#10202b" font-size="12" font-weight="700" text-anchor="middle">01</text>
+    <text x="105" y="163" fill="#dbe6ef" font-size="14" font-weight="700">添加书源</text>
+    <text x="70" y="197" fill="#8ca2b7" font-size="11">粘贴 JSON、选择本地文件或输入链接</text>
+    <rect x="69" y="216" width="290" height="121" rx="9" fill="#101821" stroke="#2d4051"/>
+    <circle cx="86" cy="234" r="3" fill="#f27c78"/><circle cx="97" cy="234" r="3" fill="#edc36f"/><circle cx="108" cy="234" r="3" fill="#79d49c"/>
+    <text x="84" y="259" fill="#8eacd1" font-size="10" font-family="monospace">{</text>
+    <text x="101" y="279" fill="#9de0c5" font-size="10" font-family="monospace">"bookSourceName":</text>
+    <text x="223" y="279" fill="#e5bd8a" font-size="10" font-family="monospace">"晨星书库"</text>
+    <text x="101" y="299" fill="#9de0c5" font-size="10" font-family="monospace">"searchUrl":</text>
+    <text x="187" y="299" fill="#e5bd8a" font-size="10" font-family="monospace">"https://…"</text>
+    <text x="84" y="320" fill="#8eacd1" font-size="10" font-family="monospace">}</text>
+    <text x="70" y="375" fill="#98aabd" font-size="11">订阅源也可定期刷新书源列表。</text>
+
+    <path d="M394 267h33" stroke="#77c9ba" stroke-width="2"/><path d="m420 260 9 7-9 7" fill="none" stroke="#77c9ba" stroke-width="2"/>
+
+    <rect x="432" y="124" width="336" height="286" rx="15" fill="#192635" stroke="#344a5d"/>
+    <circle cx="463" cy="158" r="16" fill="url(#mint)"/><text x="463" y="163" fill="#10202b" font-size="12" font-weight="700" text-anchor="middle">02</text>
+    <text x="491" y="163" fill="#dbe6ef" font-size="14" font-weight="700">管理启用状态</text>
+    <text x="456" y="197" fill="#8ca2b7" font-size="11">只搜索已启用的文本书源</text>
+    <rect x="456" y="216" width="289" height="42" rx="7" fill="#203144"/>
+    <rect x="470" y="229" width="15" height="15" rx="3" fill="#8fe2c2"/><path d="m474 236 3 3 5-6" fill="none" stroke="#17312e" stroke-width="2"/>
+    <text x="497" y="239" fill="#dbe6ef" font-size="11">晨星书库</text><text x="717" y="239" fill="#8da1b5" font-size="10" text-anchor="end">启用</text>
+    <rect x="456" y="266" width="289" height="42" rx="7" fill="#1b2938"/>
+    <rect x="470" y="279" width="15" height="15" rx="3" fill="#8fe2c2"/><path d="m474 286 3 3 5-6" fill="none" stroke="#17312e" stroke-width="2"/>
+    <text x="497" y="289" fill="#dbe6ef" font-size="11">远方阅读</text><text x="717" y="289" fill="#8da1b5" font-size="10" text-anchor="end">启用</text>
+    <rect x="456" y="316" width="289" height="42" rx="7" fill="#1b2938"/>
+    <rect x="470" y="329" width="15" height="15" rx="3" fill="#26384a" stroke="#56697e"/>
+    <text x="497" y="339" fill="#8497ab" font-size="11">旧书源</text><text x="717" y="339" fill="#8295a8" font-size="10" text-anchor="end">已停用</text>
+    <text x="456" y="383" fill="#98aabd" font-size="11">可批量选择、启用或删除书源。</text>
+
+    <path d="M780 267h33" stroke="#77c9ba" stroke-width="2"/><path d="m806 260 9 7-9 7" fill="none" stroke="#77c9ba" stroke-width="2"/>
+
+    <rect x="818" y="124" width="336" height="286" rx="15" fill="#192635" stroke="#344a5d"/>
+    <circle cx="849" cy="158" r="16" fill="url(#mint)"/><text x="849" y="163" fill="#10202b" font-size="12" font-weight="700" text-anchor="middle">03</text>
+    <text x="877" y="163" fill="#dbe6ef" font-size="14" font-weight="700">搜索并加入书架</text>
+    <rect x="842" y="188" width="288" height="39" rx="8" fill="#101821" stroke="#334a5e"/>
+    <text x="859" y="213" fill="#788ca2" font-size="11">⌕　输入书名或作者</text>
+    <rect x="842" y="240" width="288" height="66" rx="8" fill="#203144"/>
+    <rect x="855" y="252" width="34" height="42" rx="4" fill="#d6a36d"/><rect x="860" y="257" width="24" height="32" rx="2" fill="#f2d8b4" opacity=".75"/>
+    <text x="901" y="263" fill="#e3ebf3" font-size="11">沿海的灯塔</text><text x="901" y="281" fill="#91a5b9" font-size="10">作者：林间　·　多个书源</text>
+    <text x="1110" y="277" fill="#9fe5cc" font-size="17" text-anchor="end">＋</text>
+    <rect x="842" y="316" width="288" height="66" rx="8" fill="#1d2b3a"/>
+    <rect x="855" y="328" width="34" height="42" rx="4" fill="#77a9c1"/><rect x="860" y="333" width="24" height="32" rx="2" fill="#d4e8ee" opacity=".72"/>
+    <text x="901" y="339" fill="#e3ebf3" font-size="11">给未来的信</text><text x="901" y="357" fill="#91a5b9" font-size="10">作者：夏雨　·　可查看目录</text>
+    <text x="1110" y="353" fill="#9fe5cc" font-size="17" text-anchor="end">＋</text>
+  </g>
+  <rect x="46" y="432" width="1108" height="1" fill="#344a5d"/>
+  <text x="600" y="463" fill="#9cb1c4" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="11" text-anchor="middle">搜索结果加入书架后，在线章节会在首次打开时加载。</text>
+</svg>

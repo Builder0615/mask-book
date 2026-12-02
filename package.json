@@ -1,7 +1,7 @@
 {
   "name": "mask-read",
   "description": "在 VS Code 底部状态栏阅读本地书籍，并通过 Legado 书源搜索在线书籍。",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "publisher": "builder0615",
   "license": "MIT",
   "repository": {

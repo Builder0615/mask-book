@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       release_tag:
-        description: 'Release tag, for example v0.1.4; must match package.json'
+        description: 'Release tag, for example v0.2.2; must match package.json'
         required: true
         type: string
 
